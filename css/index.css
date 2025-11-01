@@ -1,0 +1,14 @@
+body{
+    font-family: "Source Sans 3", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Poppins", sans-serif;
+}
+
+.home .container h1{
+    font-size:80px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.home p{
+    font-family: 'Times New Roman', Times, serif;
+}
